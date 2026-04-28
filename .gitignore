@@ -216,3 +216,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific outputs
+experiments/
+diagnostics/
+wandb/
+
+# Simulation data
+DATA_GEN/raw_dataset/
+DATA_GEN/OOD_dataset/
+DATA_GEN/OOD_BC_psi_dataset/
+DATA_GEN/initial_list.npy
+DATA_GEN/coefficient_list.npy
+*.npy
+*.npz
+*.pvd
+*.vtu
+
+# OS
+.DS_Store
