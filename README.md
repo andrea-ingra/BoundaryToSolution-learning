@@ -13,7 +13,6 @@ The repository includes:
 
 ## Repo structure
 ``` 
-/
 
 ├── DATA_GEN
 │   ├── categorised _rows.txt 
