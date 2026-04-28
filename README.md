@@ -1,5 +1,10 @@
-# Learning the boundary-to-solution mapping of
-nonlinear flow PDEs.
+# Learning the boundary-to-solution mapping of nonlinear flow PDEs.
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/Python-3.15-blue.svg)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.7.1-ee4c2c.svg)
+![Firedrake](https://img.shields.io/badge/Firedrake-2026.4.0-orange.svg)
+![WandB](https://img.shields.io/badge/Weights_&_Biases-FFCC33?logo=WeightsAndBiases&logoColor=black)
+
 > This repository is the official implementation of *Learning the boundary-to-solution mapping of
 nonlinear flow PDEs*, a dissertation submitted for the degree of Master of Science in Financial Mathematics at UCL.
 > Andrea Ingrassia, with the suprevision of Prof. Hao Ni (UCL) and Dr. Wei Pan (ECMWF).
@@ -99,7 +104,7 @@ python DATA_GEN/main.py fin_dataset --config DATA_GEN/config.yaml
 #### Step 4: Generate OOD datasets
 To generate the out-of-distribution datasets (one sample per class), run the following line
 ```
-python DATA_GEN/main.py OOD_dataset --workspace ,/DATA_GEN
+python DATA_GEN/main.py OOD_dataset --workspace ./DATA_GEN
 ```
 Each sample will be saved in a folder, specifying what class of OOD test it is part of.
 
