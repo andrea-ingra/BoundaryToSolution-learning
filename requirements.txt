@@ -1,10 +1,9 @@
-# This file lists the Python dependencies that need to be installed via pip.
-# It excludes standard Python libraries as well as torch and firedrake, which require separate installation procedures.
-
-numpy
-PyYAML
-tqdm
-matplotlib
-wandb
-scikit-learn
-torchinfo
+matplotlib==3.6.3
+numpy==1.24.2
+PyYAML==6.0
+PyYAML==6.0.3
+scikit_learn==1.2.1
+torch==2.2.1
+torchinfo==1.8.0
+tqdm==4.66.2
+wandb==0.26.1
