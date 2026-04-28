@@ -24,6 +24,9 @@ The repository includes:
 │   ├── main.py                     # Main script to run simulations and data generation
 │   ├── runners.py                  # Orchestrates different simulation modes (animation, dataset, etc.)
 │   └── utility.py                  # Helper functions for workspace management
+├── LICENSE
+├── README.md
+├── requirements.txt                
 ├── src
 │   ├── data
 │   │   ├── __init__.py
@@ -41,7 +44,6 @@ The repository includes:
 │   ├── eval_fwd_OOD.py             # Script to evaluate the forward model on out-of-distribution test sets
 │   ├── train_fwd.py                # Script to train the forward model (FNO)
 │   └── train_fwd_sweep.py          # Hyperparameter‑sweep training script for the forward model
-├── requirements.txt                # Project dependencies
 └── sweep_fwd.yaml                  # Configuration file used for Hyperparameter‑sweep
 
 ```
