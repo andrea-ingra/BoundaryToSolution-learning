@@ -1,0 +1,40 @@
+# ----------------------------------------------------
+# Configuration for the Euler Simulation Pipeline
+# ----------------------------------------------------
+# This file defines all parameters for running the simulation.
+# Settings can be overridden by command-line arguments in main.py.
+
+# -- General Settings --
+# The main workspace directory where all output subdirectories 
+# ('raw_dataset', 'dataset', etc.) will be created.
+workspace: "./DATA_GEN"
+
+# -- Simulation Parameters --
+# These control the physics and resolution of the simulation.
+simulation_params:
+  nx: 64      # Grid resolution (nx x nx grid)
+  T: 50       # Total simulation time in seconds
+  dt: 0.0005  # Timestep for the numerical solver
+
+# -- Dataset Generation Settings --
+# These are used for the 'generate' and 'finalize' modes.
+dataset_params:
+  # Path to the .npy file created by coefficient_generator.py.
+  # This file contains the pool of boundary conditions to simulate.
+  input_coeffs_path: "DATA_GEN/initial_list.npy"
+
+  # Path where the final, ordered coefficients file will be saved
+  # after the 'finalize' step.
+  final_coeffs_path: "DATA_GEN/coefficient_list.npy"
+
+  # --- Settings for 'generate' mode ---
+  # The row index in the input_coeffs file to start generating from.
+  # Allows you to resume generation. Set to 0 to start from the beginning.
+  start_from_row: 0
+  # The number of samples to attempt to generate in a single run.
+  num_to_gen: 800
+
+  # --- Settings for 'finalize' mode ---
+  # Whether to delete the 'raw_dataset' directory after successfully
+  # creating the final dataset.
+  cleanup_raw: True
